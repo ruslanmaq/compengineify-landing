@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Processing Addendum — CompEngineify</title>
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg" />
+  <style>
+    body { font-family: Inter, -apple-system, Segoe UI, Roboto, sans-serif; color: #0f172a; margin: 0; line-height: 1.65; }
+    header { background: #0f172a; padding: 16px 24px; }
+    header a { color: #fff; text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; gap: 8px; }
+    header img { width: 28px; height: 28px; }
+    main { max-width: 760px; margin: 0 auto; padding: 32px 24px 64px; }
+    h1 { font-size: 2rem; margin: .5rem 0 1rem; }
+    h2 { font-size: 1.3rem; margin-top: 2rem; }
+    a { color: #4f46e5; }
+    em { color: #64748b; }
+    footer { text-align: center; color: #64748b; font-size: .85rem; padding: 24px; border-top: 1px solid #e2e8f0; }
+  </style>
+</head>
+<body>
+  <header><a href="index.html"><img src="img/compengineify-mark.svg" alt="" />CompEngineify</a></header>
+  <main>
+<h1>Data Processing Addendum (DPA)</h1>
+<p><em>Last updated: 2026-09-15</em></p>
+<p>This DPA forms part of the agreement between CompEngineify LLC ("Processor") and the merchant
+("Controller") for use of CompEngine. It applies where the Controller's use involves personal
+data protected by the GDPR, UK GDPR, or comparable laws.</p>
+<h2>1. Roles</h2>
+<p>The Controller determines the purposes and means of processing customer personal data. The
+Processor processes it only on the Controller's documented instructions, which include this DPA,
+the app's configuration, and normal use of the service.</p>
+<h2>2. Scope of processing</h2>
+<ul>
+<li><strong>Subject matter:</strong> calculating compensation and commissions from the Controller's store data</li>
+<li><strong>Duration:</strong> the term of the subscription, plus the retention periods in section 7</li>
+<li><strong>Categories of data subjects:</strong> the Controller's customers and distributors</li>
+<li><strong>Categories of personal data:</strong> first and last name, email address, store customer id,
+  order line items and amounts, distributor relationships</li>
+<li><strong>Special categories:</strong> none. The Processor does not request or require sensitive data.</li>
+</ul>
+<h2>3. Processor obligations</h2>
+<p>The Processor will:
+- process personal data only per the Controller's instructions, and notify the Controller if an
+  instruction appears to breach applicable law
+- ensure personnel with access are bound by confidentiality
+- implement the technical and organizational measures in section 5
+- assist the Controller with data subject requests, security, breach notification, and impact
+  assessments, taking into account the information available to the Processor
+- delete or return personal data at the end of the service, per section 7</p>
+<h2>4. Sub-processors</h2>
+<p>The Controller authorizes the sub-processors listed in the Privacy Policy (AWS, Shopify, and
+Anthropic where the AI assistant is enabled). The Processor remains responsible for their
+performance and will give notice before adding a sub-processor, allowing the Controller to object.</p>
+<h2>5. Security measures</h2>
+<ul>
+<li>Encryption in transit (TLS) and at rest (AWS KMS) for all data</li>
+<li>Authentication required for all access; role-based limits on what each user can see</li>
+<li>Access to personal data is logged with the acting user and the record affected</li>
+<li>Secrets held in a managed secret store, never in source code</li>
+<li>Automated, retained backups and deletion protection on the database</li>
+<li>Documented incident response with merchant notification without undue delay, and within 72
+  hours of confirming a personal data breach</li>
+<li>The full data protection policy is available on request</li>
+</ul>
+<h2>6. Data subject requests</h2>
+<p>Where a data subject contacts the Processor directly, the Processor will refer them to the
+Controller and assist the Controller in responding within the legal deadline.</p>
+<h2>7. Deletion and return</h2>
+<p>On termination or uninstall, the Processor marks the store inactive immediately and deletes
+personal data within 24 months, or sooner on written request, except de-identified commission
+records retained for financial record-keeping.</p>
+<h2>8. International transfers</h2>
+<p>Processing occurs in the United States. For transfers from the EEA, UK, or Switzerland, the
+parties incorporate the EU Standard Contractual Clauses (module two, controller to processor),
+with the UK Addendum where applicable. The details in sections 2 and 4 populate their annexes.</p>
+<h2>9. Audits</h2>
+<p>The Processor will make available information necessary to demonstrate compliance and will
+contribute to audits, including inspections, conducted by the Controller or its auditor, on
+reasonable notice and no more than once per year unless required by a supervisory authority.</p>
+<h2>10. Liability</h2>
+<p>Liability under this DPA is subject to the limitations in the main agreement.</p>
+<p>Contact: privacy@compengineify.com</p>
+  </main>
+  <footer><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="dpa.html">Data Processing</a> · &copy; 2026 CompEngineify LLC</footer>
+</body>
+</html>

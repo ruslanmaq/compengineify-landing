@@ -3,316 +3,287 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CompEngineify — The Commission Engine for Direct Sales Founders</title>
-  <meta name="description" content="Launch your direct sales company with a professional compensation engine. Built for rep leaders ready to go independent." />
+  <title>CompEngineify — Commissions for direct-sales brands on Shopify</title>
+  <meta name="description" content="Run your direct-sales brand on Shopify. CompEngineify calculates, explains and pays every commission — no setup fee, live in days, from $499 a month." />
+  <meta property="og:title" content="CompEngineify — Commissions for direct-sales brands on Shopify" />
+  <meta property="og:description" content="Every commission calculated, explained and paid. No setup fee. Live in days." />
+  <meta property="og:image" content="https://compengineify.com/img/commission-explained.png" />
+  <meta property="og:url" content="https://compengineify.com/" />
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png" />
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
     body { font-family: 'Inter', sans-serif; }
-    .gradient-hero { background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%); }
-    .gradient-cta { background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%); }
-    .card-hover { transition: transform 0.2s ease, box-shadow 0.2s ease; }
-    .card-hover:hover { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+    .brand-gradient { background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%); }
+    .hero-bg { background: radial-gradient(1200px 500px at 50% -10%, #312e81 0%, #0f172a 60%); }
+    .card-hover { transition: transform .2s ease, box-shadow .2s ease; }
+    .card-hover:hover { transform: translateY(-3px); box-shadow: 0 16px 32px rgba(15, 23, 42, .08); }
+    .shot { border-radius: 14px; box-shadow: 0 24px 60px rgba(15, 23, 42, .35); border: 1px solid rgba(255,255,255,.08); }
   </style>
 </head>
-<body class="bg-white text-gray-900 antialiased">
+<body class="bg-white text-slate-900 antialiased">
 
   <!-- NAV -->
-  <nav class="gradient-hero px-6 py-4">
-    <div class="max-w-6xl mx-auto flex items-center justify-between">
-      <div class="flex items-center gap-2">
-        <div class="w-8 h-8 bg-blue-500 rounded-lg flex items-center justify-center">
-          <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 11h.01M12 11h.01M15 11h.01M4 19h16a2 2 0 002-2V7a2 2 0 00-2-2H4a2 2 0 00-2 2v10a2 2 0 002 2z" />
-          </svg>
-        </div>
-        <span class="text-white font-bold text-lg">CompEngineify</span>
-      </div>
-      <a href="#early-access" class="bg-blue-500 hover:bg-blue-400 text-white text-sm font-semibold px-4 py-2 rounded-lg transition-colors">
-        Get Early Access
+  <nav class="hero-bg px-6 py-4 sticky top-0 z-20">
+    <div class="max-w-6xl mx-auto flex items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-2">
+        <img src="img/compengineify-mark.svg" alt="" class="w-8 h-8" />
+        <span class="text-white font-bold text-lg">CompEngine<span class="text-indigo-300">ify</span></span>
       </a>
+      <div class="hidden md:flex items-center gap-6 text-sm text-slate-300">
+        <a href="#features" class="hover:text-white">Features</a>
+        <a href="#compare" class="hover:text-white">Why us</a>
+        <a href="#pricing" class="hover:text-white">Pricing</a>
+        <a href="#faq" class="hover:text-white">FAQ</a>
+      </div>
+      <a href="#demo" class="brand-gradient text-white text-sm font-semibold px-4 py-2 rounded-lg hover:opacity-90">Book a demo</a>
     </div>
   </nav>
 
   <!-- HERO -->
-  <section class="gradient-hero px-6 py-24 text-center">
+  <section class="hero-bg px-6 pt-20 pb-16 text-center">
     <div class="max-w-4xl mx-auto">
-      <div class="inline-block bg-blue-500/20 text-blue-300 text-sm font-semibold px-4 py-1.5 rounded-full mb-6 border border-blue-500/30">
-        Built for direct sales founders
+      <div class="inline-flex items-center gap-2 bg-white/10 text-indigo-200 text-sm font-semibold px-4 py-1.5 rounded-full mb-6 border border-white/10">
+        <span class="w-2 h-2 rounded-full bg-emerald-400"></span> A commission engine built for Shopify
       </div>
       <h1 class="text-5xl md:text-6xl font-black text-white leading-tight mb-6">
-        Your comp plan.<br/>
-        <span class="text-blue-400">Launch-ready.</span>
+        Run your direct-sales brand on Shopify.<br/>
+        <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-300 to-emerald-300">We run the commissions.</span>
       </h1>
       <p class="text-xl text-slate-300 mb-10 max-w-2xl mx-auto leading-relaxed">
-        A professional compensation engine for rep leaders launching their own direct sales company — without the enterprise price tag.
+        Every commission calculated, explained to the rep who earned it, and paid — with no setup fee, live in days rather than months.
       </p>
-      <div class="flex flex-col sm:flex-row gap-4 justify-center">
-        <a href="#early-access" class="gradient-cta text-white font-bold px-8 py-4 rounded-xl text-lg hover:opacity-90 transition-opacity shadow-lg">
-          Request Early Access
-        </a>
-        <a href="#how-it-works" class="border border-slate-500 text-slate-300 font-semibold px-8 py-4 rounded-xl text-lg hover:border-slate-300 transition-colors">
-          See How It Works
-        </a>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center mb-14">
+        <a href="#demo" class="brand-gradient text-white font-bold px-8 py-4 rounded-xl text-lg hover:opacity-90 shadow-lg">Book a demo</a>
+        <a href="#pricing" class="border border-slate-500 text-slate-200 font-semibold px-8 py-4 rounded-xl text-lg hover:border-slate-300">See pricing — from $499/mo</a>
       </div>
+      <img src="img/commission-explained.png" alt="A rep's dashboard with one commission opened: $31,327.32 from 2,013 people across 4 levels, broken down by level and person" class="shot mx-auto w-full max-w-5xl" />
+      <p class="text-slate-400 text-sm mt-4">A rep taps a commission and sees exactly where it came from — every level, every person, every rate.</p>
     </div>
   </section>
 
-  <!-- SOCIAL PROOF BAR -->
-  <section class="bg-slate-50 border-y border-slate-200 px-6 py-6">
-    <div class="max-w-4xl mx-auto text-center">
-      <p class="text-slate-500 text-sm font-medium uppercase tracking-wide mb-0">
-        Trusted compensation plan architecture used by direct sales companies worldwide
-      </p>
-    </div>
-  </section>
-
-  <!-- PROBLEM -->
+  <!-- THREE PROMISES -->
   <section class="px-6 py-20">
-    <div class="max-w-4xl mx-auto text-center">
-      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
-        You've built the team.<br/>Now you want to build the company.
-      </h2>
-      <p class="text-xl text-gray-500 max-w-2xl mx-auto leading-relaxed mb-12">
-        As a top rep leader, you know exactly what a great compensation plan looks like. The problem? Enterprise compensation platforms are built for companies 10x your size — with pricing to match.
-      </p>
-      <div class="grid md:grid-cols-3 gap-6 text-left">
-        <div class="bg-red-50 border border-red-100 rounded-2xl p-6">
-          <div class="text-red-500 text-2xl mb-3">✗</div>
-          <h3 class="font-bold text-gray-900 mb-2">Enterprise pricing from day one</h3>
-          <p class="text-gray-500 text-sm">Most platforms charge thousands per month before you've enrolled your first rep.</p>
-        </div>
-        <div class="bg-red-50 border border-red-100 rounded-2xl p-6">
-          <div class="text-red-500 text-2xl mb-3">✗</div>
-          <h3 class="font-bold text-gray-900 mb-2">Built for complexity you don't need yet</h3>
-          <p class="text-gray-500 text-sm">Bloated feature sets designed for Fortune 500 direct sellers — not a founder in year one.</p>
-        </div>
-        <div class="bg-red-50 border border-red-100 rounded-2xl p-6">
-          <div class="text-red-500 text-2xl mb-3">✗</div>
-          <h3 class="font-bold text-gray-900 mb-2">Long implementation timelines</h3>
-          <p class="text-gray-500 text-sm">6–12 month onboarding delays mean you're paying before a single commission runs.</p>
-        </div>
+    <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-6">
+      <div class="rounded-2xl p-7 border border-slate-200 card-hover">
+        <div class="text-3xl mb-3">🔍</div>
+        <h3 class="font-bold text-xl mb-2">Every commission explained</h3>
+        <p class="text-slate-500">The engine records what produced each amount as it pays it — and refuses to close a month whose amounts don't add up to the cent. Reps stop asking "where did this come from?". Your support line goes quiet.</p>
+      </div>
+      <div class="rounded-2xl p-7 border border-slate-200 card-hover">
+        <div class="text-3xl mb-3">⚡</div>
+        <h3 class="font-bold text-xl mb-2">No setup fee. Live in days.</h3>
+        <p class="text-slate-500">Send us your compensation plan document. We build it for you — AI-assisted, checked by our team — and you run it against your real data before anything is paid.</p>
+      </div>
+      <div class="rounded-2xl p-7 border border-slate-200 card-hover">
+        <div class="text-3xl mb-3">🛍️</div>
+        <h3 class="font-bold text-xl mb-2">Native to Shopify</h3>
+        <p class="text-slate-500">Installs on your Shopify store in minutes. Orders, refunds, order edits, customers, starter kits and referral links flow in by themselves. Your checkout and theme stay exactly as they are.</p>
       </div>
     </div>
   </section>
 
-  <!-- SOLUTION / HOW IT WORKS -->
-  <section id="how-it-works" class="bg-slate-50 px-6 py-20">
-    <div class="max-w-4xl mx-auto">
+  <!-- FEATURES -->
+  <section id="features" class="bg-slate-50 px-6 py-20">
+    <div class="max-w-6xl mx-auto">
       <div class="text-center mb-14">
-        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-          Everything you need to run commissions.<br/>Nothing you don't.
-        </h2>
-        <p class="text-xl text-gray-500 max-w-2xl mx-auto">
-          CompEngineify handles the full commission lifecycle — so you can focus on building your team.
-        </p>
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">Everything a direct-sales company runs on</h2>
+        <p class="text-xl text-slate-500 max-w-2xl mx-auto">For your reps, for your team, and for the day someone asks how a payout was worked out.</p>
       </div>
-      <div class="grid md:grid-cols-2 gap-6">
-        <div class="bg-white rounded-2xl p-7 shadow-sm border border-slate-100 card-hover">
-          <div class="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center mb-4">
-            <svg class="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
-            </svg>
-          </div>
-          <h3 class="font-bold text-gray-900 text-lg mb-2">Genealogy & Downline Management</h3>
-          <p class="text-gray-500 text-sm leading-relaxed">Full sponsor relationships, unilevel tree structure, and downline visibility from day one.</p>
-        </div>
-        <div class="bg-white rounded-2xl p-7 shadow-sm border border-slate-100 card-hover">
-          <div class="w-10 h-10 bg-green-100 rounded-xl flex items-center justify-center mb-4">
-            <svg class="w-5 h-5 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-            </svg>
-          </div>
-          <h3 class="font-bold text-gray-900 text-lg mb-2">Commission Calculations</h3>
-          <p class="text-gray-500 text-sm leading-relaxed">Direct commissions, level overrides, and matching bonuses — calculated accurately every period.</p>
-        </div>
-        <div class="bg-white rounded-2xl p-7 shadow-sm border border-slate-100 card-hover">
-          <div class="w-10 h-10 bg-purple-100 rounded-xl flex items-center justify-center mb-4">
-            <svg class="w-5 h-5 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
-            </svg>
-          </div>
-          <h3 class="font-bold text-gray-900 text-lg mb-2">Rank Advancement</h3>
-          <p class="text-gray-500 text-sm leading-relaxed">Define your own ranks and qualification rules. Reps see their progress in real time.</p>
-        </div>
-        <div class="bg-white rounded-2xl p-7 shadow-sm border border-slate-100 card-hover">
-          <div class="w-10 h-10 bg-orange-100 rounded-xl flex items-center justify-center mb-4">
-            <svg class="w-5 h-5 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-            </svg>
-          </div>
-          <h3 class="font-bold text-gray-900 text-lg mb-2">Flexible Plan Design</h3>
-          <p class="text-gray-500 text-sm leading-relaxed">Build your compensation plan your way — volume types, qualification functions, and bonus structures you control.</p>
-        </div>
-        <div class="bg-white rounded-2xl p-7 shadow-sm border border-slate-100 card-hover">
-          <div class="w-10 h-10 bg-cyan-100 rounded-xl flex items-center justify-center mb-4">
-            <svg class="w-5 h-5 text-cyan-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
-            </svg>
-          </div>
-          <h3 class="font-bold text-gray-900 text-lg mb-2">API-First Architecture</h3>
-          <p class="text-gray-500 text-sm leading-relaxed">Connect to your existing store, CRM, or payment processor. CompEngineify handles the commissions, you own the rest.</p>
-        </div>
-        <div class="bg-white rounded-2xl p-7 shadow-sm border border-slate-100 card-hover">
-          <div class="w-10 h-10 bg-pink-100 rounded-xl flex items-center justify-center mb-4">
-            <svg class="w-5 h-5 text-pink-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-            </svg>
-          </div>
-          <h3 class="font-bold text-gray-900 text-lg mb-2">Commission Dashboard</h3>
-          <p class="text-gray-500 text-sm leading-relaxed">Real-time earnings visibility for you and your reps. Transparent, auditable, period-by-period.</p>
-        </div>
+
+      <h3 class="text-sm font-bold uppercase tracking-wide text-indigo-600 mb-4">For your reps</h3>
+      <div class="grid md:grid-cols-3 gap-5 mb-12">
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 card-hover"><h4 class="font-bold mb-1">Rep dashboard</h4><p class="text-slate-500 text-sm">Earnings, volumes, rank and what's left to reach the next one — for this month, as it happens.</p></div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 card-hover"><h4 class="font-bold mb-1">Path to Promotion</h4><p class="text-slate-500 text-sm">Exactly what stands between a rep and their next rank, which of their people are closest, and a nudge in the last week of the month when one requirement is all that's missing.</p></div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 card-hover"><h4 class="font-bold mb-1">AI assistant</h4><p class="text-slate-500 text-sm">Reps ask "how close am I to my next rank?" or "who on my team is about to rank up?" and get an answer from their own numbers.</p></div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 card-hover"><h4 class="font-bold mb-1">My Team &amp; My Customers</h4><p class="text-slate-500 text-sm">Their genealogy, their customers and their customers' orders — and a notification when a customer places their first order.</p></div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 card-hover"><h4 class="font-bold mb-1">Wallet &amp; store credit</h4><p class="text-slate-500 text-sm">What they're owed and what's been paid — and, if you allow it, their balance as store credit to spend in your Shopify store the same day.</p></div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 card-hover"><h4 class="font-bold mb-1">On their phone</h4><p class="text-slate-500 text-sm">Add to Home Screen and it opens like an app, with referral links and order building in their pocket.</p></div>
+      </div>
+
+      <h3 class="text-sm font-bold uppercase tracking-wide text-indigo-600 mb-4">For your team</h3>
+      <div class="grid md:grid-cols-3 gap-5 mb-12">
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 card-hover"><h4 class="font-bold mb-1">Your plan, as written</h4><p class="text-slate-500 text-sm">Unilevel, generation, matching, rank advancement, fast-start, group volume, retail and product-pack bonuses, grace periods and leader rules — every version kept, locked once it has paid a month.</p></div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 card-hover"><h4 class="font-bold mb-1">What-If &amp; Order Impact</h4><p class="text-slate-500 text-sm">See what a plan change would cost before you make it, and what one order does to everyone above it.</p></div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 card-hover"><h4 class="font-bold mb-1">Payouts</h4><p class="text-slate-500 text-sm">Credit the month, batch, approve, export for PayPal (or a CSV for your bank), mark paid. Reps are notified the moment they're paid. Never paid twice.</p></div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 card-hover"><h4 class="font-bold mb-1">Enrollment</h4><p class="text-slate-500 text-sm">Referral links, starter kits paid through your Shopify checkout, customers and VIPs placed under the right rep automatically.</p></div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 card-hover"><h4 class="font-bold mb-1">Reports</h4><p class="text-slate-500 text-sm">Payouts by bonus and by rank, rank movement, any rep's breakdown, run comparisons — and a full drill-down from a total to the order behind it.</p></div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 card-hover"><h4 class="font-bold mb-1">Notifications</h4><p class="text-slate-500 text-sm">Month-end results, ranks reached, new team members, grace granted, payouts — each rep told what matters to them.</p></div>
+      </div>
+
+      <h3 class="text-sm font-bold uppercase tracking-wide text-indigo-600 mb-4">For the day someone asks</h3>
+      <div class="grid md:grid-cols-3 gap-5">
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 card-hover"><h4 class="font-bold mb-1">Income disclosure</h4><p class="text-slate-500 text-sm">Your income disclosure statement, generated from what you actually paid — the document regulators and prospects ask for.</p></div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 card-hover"><h4 class="font-bold mb-1">Distributor agreement</h4><p class="text-slate-500 text-sm">Every rep accepts your agreement at sign-up, every new version at their next sign-in — with when, and from where, on record.</p></div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 card-hover"><h4 class="font-bold mb-1">Your data, on its own</h4><p class="text-slate-500 text-sm">Each company has its own encrypted database, with continuous backups. Nothing you hold sits beside another company's.</p></div>
       </div>
     </div>
   </section>
 
-  <!-- WHO IT'S FOR -->
+  <!-- SCREENS -->
   <section class="px-6 py-20">
-    <div class="max-w-4xl mx-auto text-center">
-      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Who it's for</h2>
-      <p class="text-xl text-gray-500 mb-12 max-w-2xl mx-auto">CompEngineify is purpose-built for one person: the rep leader who's ready to become a founder.</p>
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">What reps see</h2>
+        <p class="text-lg text-slate-500 mb-4">A wallet that says what they're owed and what they've been paid. A month that explains itself. Answers before they have to ask you.</p>
+        <p class="text-lg text-slate-500">The fewer questions your reps have to ask, the more time your team spends growing the business.</p>
+      </div>
+      <img src="img/wallet.png" alt="A rep's wallet: balance, total earned, total paid and history" class="shot w-full" />
+    </div>
+  </section>
+
+  <!-- COMPARE -->
+  <section id="compare" class="bg-slate-900 px-6 py-20">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold text-white text-center mb-4">Why companies choose CompEngineify</h2>
+      <p class="text-slate-400 text-center text-lg mb-10">Compared with the commission software direct-sales companies usually buy.</p>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-sm md:text-base">
+          <thead>
+            <tr class="text-slate-400 border-b border-slate-700">
+              <th class="py-3 pr-4 font-medium"></th>
+              <th class="py-3 px-4 font-medium">Typical MLM software</th>
+              <th class="py-3 pl-4 font-bold text-white">CompEngineify</th>
+            </tr>
+          </thead>
+          <tbody class="text-slate-300">
+            <tr class="border-b border-slate-800"><td class="py-3 pr-4 text-slate-400">Setup fee</td><td class="py-3 px-4">Often $10,000–$30,000</td><td class="py-3 pl-4 text-emerald-300 font-semibold">$0</td></tr>
+            <tr class="border-b border-slate-800"><td class="py-3 pr-4 text-slate-400">Time to launch</td><td class="py-3 px-4">Weeks to months</td><td class="py-3 pl-4 text-emerald-300 font-semibold">Days</td></tr>
+            <tr class="border-b border-slate-800"><td class="py-3 pr-4 text-slate-400">Shopify</td><td class="py-3 px-4">A connector to a separate system</td><td class="py-3 pl-4 text-emerald-300 font-semibold">Built for it: orders, refunds, edits, customers, kits</td></tr>
+            <tr class="border-b border-slate-800"><td class="py-3 pr-4 text-slate-400">Why a rep was paid</td><td class="py-3 px-4">Varies — often totals per bonus</td><td class="py-3 pl-4 text-emerald-300 font-semibold">Every level, person and rate — stored when the month closes</td></tr>
+            <tr class="border-b border-slate-800"><td class="py-3 pr-4 text-slate-400">Compliance</td><td class="py-3 px-4">Usually left to you</td><td class="py-3 pl-4 text-emerald-300 font-semibold">Income disclosure, agreement capture, plan checks included</td></tr>
+            <tr class="border-b border-slate-800"><td class="py-3 pr-4 text-slate-400">AI</td><td class="py-3 px-4">Rarely</td><td class="py-3 pl-4 text-emerald-300 font-semibold">An assistant for reps; your plan imported from its document</td></tr>
+            <tr><td class="py-3 pr-4 text-slate-400">Starting price</td><td class="py-3 px-4">Plus the setup fee</td><td class="py-3 pl-4 text-emerald-300 font-semibold">$499/month, 30-day free trial</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing" class="px-6 py-20">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">Simple pricing. No setup fee.</h2>
+        <p class="text-xl text-slate-500">Every plan: your plan built for you, every feature, a 30-day free trial, billed through Shopify. Priced by active reps.</p>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="rounded-2xl border-2 border-indigo-500 p-7 relative card-hover">
+          <div class="absolute -top-3 left-6 brand-gradient text-white text-xs font-bold px-3 py-1 rounded-full">Start here</div>
+          <div class="font-bold text-lg">Starter</div>
+          <div class="text-4xl font-black my-3">$499<span class="text-base font-normal text-slate-500">/mo</span></div>
+          <ul class="text-sm text-slate-600 space-y-2">
+            <li>✓ Up to 300 active reps</li><li>✓ 1 support hour a month</li><li>✓ 3,000 AI assistant messages</li>
+          </ul>
+        </div>
+        <div class="rounded-2xl border border-slate-200 p-7 card-hover">
+          <div class="font-bold text-lg">Growth</div>
+          <div class="text-4xl font-black my-3">$1,499<span class="text-base font-normal text-slate-500">/mo</span></div>
+          <ul class="text-sm text-slate-600 space-y-2">
+            <li>✓ Up to 1,000 active reps</li><li>✓ 2 support hours a month</li><li>✓ 10,000 AI assistant messages</li>
+          </ul>
+        </div>
+        <div class="rounded-2xl border border-slate-200 p-7 card-hover">
+          <div class="font-bold text-lg">Scale</div>
+          <div class="text-4xl font-black my-3">$3,999<span class="text-base font-normal text-slate-500">/mo</span></div>
+          <ul class="text-sm text-slate-600 space-y-2">
+            <li>✓ Up to 5,000 active reps</li><li>✓ 5 support hours a month</li><li>✓ 40,000 AI assistant messages</li>
+          </ul>
+        </div>
+        <div class="rounded-2xl border border-slate-200 p-7 card-hover">
+          <div class="font-bold text-lg">Enterprise</div>
+          <div class="text-4xl font-black my-3">$9,999<span class="text-base font-normal text-slate-500">/mo</span></div>
+          <ul class="text-sm text-slate-600 space-y-2">
+            <li>✓ Up to 25,000 active reps</li><li>✓ 10 support hours a month</li><li>✓ 150,000 AI assistant messages</li>
+          </ul>
+        </div>
+      </div>
+      <p class="text-center text-slate-500 text-sm mt-6">An active rep is one whose distributorship is active. Going past your plan is never a shutdown: you're told, and have a full month to upgrade. Support beyond the included hours is $150/hour, only when you ask for it.</p>
+    </div>
+  </section>
+
+  <!-- WHO -->
+  <section class="bg-slate-50 px-6 py-20">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-12">Who it's for</h2>
       <div class="grid md:grid-cols-3 gap-6 text-left">
-        <div class="border border-slate-200 rounded-2xl p-6 card-hover">
-          <div class="text-3xl mb-3">🏆</div>
-          <h3 class="font-bold text-gray-900 mb-2">Top Rep Leaders</h3>
-          <p class="text-gray-500 text-sm">You've built a downline, you know how comp plans work, and you're ready to launch your own brand.</p>
-        </div>
-        <div class="border border-slate-200 rounded-2xl p-6 card-hover">
-          <div class="text-3xl mb-3">🚀</div>
-          <h3 class="font-bold text-gray-900 mb-2">Direct Sales Startups</h3>
-          <p class="text-gray-500 text-sm">Pre-revenue or early stage companies that need real commission infrastructure without a 12-month setup.</p>
-        </div>
-        <div class="border border-slate-200 rounded-2xl p-6 card-hover">
-          <div class="text-3xl mb-3">🛍️</div>
-          <h3 class="font-bold text-gray-900 mb-2">Product Brands with Reps</h3>
-          <p class="text-gray-500 text-sm">Supplement, wellness, or lifestyle brands adding a rep channel and needing a real commission engine — not a spreadsheet.</p>
-        </div>
+        <div class="bg-white border border-slate-200 rounded-2xl p-6 card-hover"><div class="text-3xl mb-3">🏆</div><h3 class="font-bold mb-2">Leaders launching a company</h3><p class="text-slate-500 text-sm">You know what a great plan looks like. Launch it without a six-figure software bill.</p></div>
+        <div class="bg-white border border-slate-200 rounded-2xl p-6 card-hover"><div class="text-3xl mb-3">🛍️</div><h3 class="font-bold mb-2">Shopify brands adding reps</h3><p class="text-slate-500 text-sm">Wellness, beauty and lifestyle brands turning customers into a sales team, on the store they already run.</p></div>
+        <div class="bg-white border border-slate-200 rounded-2xl p-6 card-hover"><div class="text-3xl mb-3">🔁</div><h3 class="font-bold mb-2">Companies switching</h3><p class="text-slate-500 text-sm">Moving to Shopify, or away from software your reps can't make sense of. We import your reps, customers and orders.</p></div>
       </div>
     </div>
   </section>
 
-  <!-- PRICING TEASER -->
-  <section class="bg-slate-900 px-6 py-20 text-center">
-    <div class="max-w-2xl mx-auto">
-      <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Startup pricing.<br/>Not startup features.</h2>
-      <p class="text-xl text-slate-400 mb-8">
-        Early access members get founder pricing — locked in before we launch publicly. No long-term contracts. Cancel anytime.
-      </p>
-      <div class="bg-slate-800 rounded-2xl p-8 border border-slate-700 text-left mb-8">
-        <div class="flex items-center justify-between mb-6">
-          <div>
-            <div class="text-white font-bold text-xl">Founder Plan</div>
-            <div class="text-slate-400 text-sm">Early access pricing</div>
-          </div>
-          <div class="text-right">
-            <div class="text-blue-400 font-black text-4xl">$199<span class="text-xl font-normal text-slate-400">/mo</span></div>
-            <div class="text-slate-500 text-xs">vs. $2,000–$5,000/mo elsewhere</div>
-          </div>
-        </div>
-        <ul class="space-y-3 text-slate-300 text-sm">
-          <li class="flex items-center gap-2"><span class="text-green-400">✓</span> Unlimited reps</li>
-          <li class="flex items-center gap-2"><span class="text-green-400">✓</span> Unilevel genealogy</li>
-          <li class="flex items-center gap-2"><span class="text-green-400">✓</span> Commission runs every period</li>
-          <li class="flex items-center gap-2"><span class="text-green-400">✓</span> Rank advancement engine</li>
-          <li class="flex items-center gap-2"><span class="text-green-400">✓</span> API access</li>
-          <li class="flex items-center gap-2"><span class="text-green-400">✓</span> Founder support (direct access to the team)</li>
-        </ul>
+  <!-- FAQ -->
+  <section id="faq" class="px-6 py-20">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-10">Questions</h2>
+      <div class="space-y-4">
+        <details class="border border-slate-200 rounded-xl p-5"><summary class="font-semibold cursor-pointer">Do I have to build the compensation plan myself?</summary><p class="text-slate-600 mt-3">No. Send us your plan document; we build it, you check it against your own data, and nothing is paid until you're satisfied. Every plan comes with this, on every tier.</p></details>
+        <details class="border border-slate-200 rounded-xl p-5"><summary class="font-semibold cursor-pointer">Which kinds of plans do you support?</summary><p class="text-slate-600 mt-3">Unilevel with generation, matching, rank-advancement, fast-start, group-volume, retail-profit and product-pack bonuses, rank qualifications with leg and leader rules, and grace periods. If your plan needs something else, tell us on the demo.</p></details>
+        <details class="border border-slate-200 rounded-xl p-5"><summary class="font-semibold cursor-pointer">Does it change my Shopify checkout or theme?</summary><p class="text-slate-600 mt-3">No. CompEngineify listens to your store's events — orders, payments, refunds, edits, new customers — and leaves checkout, shipping and your theme as they are.</p></details>
+        <details class="border border-slate-200 rounded-xl p-5"><summary class="font-semibold cursor-pointer">How are reps paid?</summary><p class="text-slate-600 mt-3">Each month's commissions go to each rep's wallet. You batch, approve and export a payout file for PayPal or your bank, then mark it paid and reps are notified. If you allow it, reps can take their balance as store credit in your shop instead.</p></details>
+        <details class="border border-slate-200 rounded-xl p-5"><summary class="font-semibold cursor-pointer">What happens if we grow past our plan?</summary><p class="text-slate-600 mt-3">You're told at 80% and again when you pass it, and you have a full month to upgrade. We never switch anything off — your commission history is too important for that.</p></details>
+        <details class="border border-slate-200 rounded-xl p-5"><summary class="font-semibold cursor-pointer">Is our data kept separate from other companies'?</summary><p class="text-slate-600 mt-3">Yes. Each company has its own encrypted database, with continuous backups and a tested restore for a single company.</p></details>
       </div>
-      <a href="#early-access" class="gradient-cta text-white font-bold px-8 py-4 rounded-xl text-lg hover:opacity-90 transition-opacity shadow-lg inline-block">
-        Lock In Founder Pricing
-      </a>
     </div>
   </section>
 
-  <!-- EARLY ACCESS FORM -->
-  <section id="early-access" class="px-6 py-20 bg-white">
+  <!-- DEMO FORM -->
+  <section id="demo" class="bg-slate-50 px-6 py-20">
     <div class="max-w-xl mx-auto text-center">
-      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Get Early Access</h2>
-      <p class="text-xl text-gray-500 mb-10">
-        We're onboarding a small group of founders first. Tell us about your company and we'll reach out personally.
-      </p>
-      <form
-        action="https://formspree.io/f/xkolwrog"
-        method="POST"
-        class="space-y-4 text-left"
-      >
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">See it with your plan</h2>
+      <p class="text-xl text-slate-500 mb-10">Tell us about your company. We'll show you CompEngineify running a plan like yours.</p>
+      <form action="https://formspree.io/f/xkolwrog" method="POST" class="space-y-4 text-left">
         <div>
-          <label class="block text-sm font-semibold text-gray-700 mb-1">Your Name</label>
-          <input
-            type="text"
-            name="name"
-            required
-            placeholder="Jane Smith"
-            class="w-full border border-slate-200 rounded-xl px-4 py-3 text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-          />
+          <label class="block text-sm font-semibold text-slate-700 mb-1" for="name">Your name</label>
+          <input id="name" type="text" name="name" required placeholder="Jane Smith" class="w-full border border-slate-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
         </div>
         <div>
-          <label class="block text-sm font-semibold text-gray-700 mb-1">Email Address</label>
-          <input
-            type="email"
-            name="email"
-            required
-            placeholder="jane@yourcompany.com"
-            class="w-full border border-slate-200 rounded-xl px-4 py-3 text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-          />
+          <label class="block text-sm font-semibold text-slate-700 mb-1" for="email">Email</label>
+          <input id="email" type="email" name="email" required placeholder="jane@yourcompany.com" class="w-full border border-slate-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
         </div>
         <div>
-          <label class="block text-sm font-semibold text-gray-700 mb-1">Company Name (or idea)</label>
-          <input
-            type="text"
-            name="company"
-            placeholder="My Direct Sales Company"
-            class="w-full border border-slate-200 rounded-xl px-4 py-3 text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-          />
+          <label class="block text-sm font-semibold text-slate-700 mb-1" for="company">Company (or store)</label>
+          <input id="company" type="text" name="company" placeholder="Glow Beauty" class="w-full border border-slate-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
         </div>
         <div>
-          <label class="block text-sm font-semibold text-gray-700 mb-1">Where are you in your journey?</label>
-          <select
-            name="stage"
-            class="w-full border border-slate-200 rounded-xl px-4 py-3 text-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-          >
-            <option value="">Select one...</option>
-            <option value="idea">Just an idea — planning to launch</option>
-            <option value="launching">Actively launching in the next 3 months</option>
-            <option value="early">Early stage — less than 100 reps</option>
-            <option value="growing">Growing — 100–1,000 reps</option>
-            <option value="migrating">Looking to migrate from another platform</option>
+          <label class="block text-sm font-semibold text-slate-700 mb-1" for="stage">Where are you?</label>
+          <select id="stage" name="stage" class="w-full border border-slate-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <option value="">Select one…</option>
+            <option value="launching">Launching in the next 3 months</option>
+            <option value="early">Under 300 reps</option>
+            <option value="growing">300–5,000 reps</option>
+            <option value="large">More than 5,000 reps</option>
+            <option value="switching">Switching from another platform</option>
           </select>
         </div>
         <div>
-          <label class="block text-sm font-semibold text-gray-700 mb-1">Anything else? (optional)</label>
-          <textarea
-            name="message"
-            rows="3"
-            placeholder="Tell us about your comp plan, product, or questions..."
-            class="w-full border border-slate-200 rounded-xl px-4 py-3 text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent resize-none"
-          ></textarea>
+          <label class="block text-sm font-semibold text-slate-700 mb-1" for="message">Anything else? (optional)</label>
+          <textarea id="message" name="message" rows="3" placeholder="Your plan type, your store, your questions…" class="w-full border border-slate-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500 resize-none"></textarea>
         </div>
-        <button
-          type="submit"
-          class="w-full gradient-cta text-white font-bold px-8 py-4 rounded-xl text-lg hover:opacity-90 transition-opacity shadow-lg"
-        >
-          Request Early Access
-        </button>
-        <p class="text-center text-slate-400 text-xs">No spam. We'll reach out personally within 48 hours.</p>
+        <button type="submit" class="w-full brand-gradient text-white font-bold px-8 py-4 rounded-xl text-lg hover:opacity-90 shadow-lg">Book a demo</button>
+        <p class="text-center text-slate-400 text-xs">We reply personally within one business day.</p>
       </form>
     </div>
   </section>
 
   <!-- FOOTER -->
-  <footer class="gradient-hero px-6 py-10 text-center">
-    <div class="max-w-4xl mx-auto">
-      <div class="flex items-center justify-center gap-2 mb-4">
-        <div class="w-7 h-7 bg-blue-500 rounded-lg flex items-center justify-center">
-          <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 11h.01M12 11h.01M15 11h.01M4 19h19a2 2 0 002-2V7a2 2 0 00-2-2H4a2 2 0 00-2 2v10a2 2 0 002 2z" />
-          </svg>
-        </div>
-        <span class="text-white font-bold">CompEngineify</span>
+  <footer class="hero-bg px-6 py-10">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-sm">
+      <div class="flex items-center gap-2">
+        <img src="img/compengineify-mark.svg" alt="" class="w-7 h-7" />
+        <span class="text-white font-bold">CompEngine<span class="text-indigo-300">ify</span></span>
       </div>
-      <p class="text-slate-400 text-sm mb-2">compengineify.com</p>
-      <p class="text-slate-600 text-xs">&copy; 2026 CompEngineify. All rights reserved.</p>
+      <div class="flex gap-5 text-slate-400">
+        <a href="privacy.html" class="hover:text-white">Privacy</a>
+        <a href="terms.html" class="hover:text-white">Terms</a>
+        <a href="dpa.html" class="hover:text-white">Data Processing</a>
+        <a href="mailto:support@compengineify.com" class="hover:text-white">support@compengineify.com</a>
+      </div>
+      <p class="text-slate-500 text-xs">&copy; 2026 CompEngineify LLC</p>
     </div>
   </footer>
 

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="CompEngineify">
+  <!-- A sponsor over three legs: the genealogy every commission is calculated from. -->
+  <defs>
+    <linearGradient id="ce-g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f46e5"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#ce-g)"/>
+  <path d="M32 17 L16 44 M32 17 L32 44 M32 17 L48 44" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="32" cy="17" r="7" fill="#34d399" stroke="#fff" stroke-width="3"/>
+  <circle cx="16" cy="46" r="5.5" fill="#fff"/>
+  <circle cx="32" cy="46" r="5.5" fill="#fff"/>
+  <circle cx="48" cy="46" r="5.5" fill="#fff"/>
+</svg>
