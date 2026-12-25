@@ -22,9 +22,9 @@
   <header><a href="index.html"><img src="img/compengineify-mark.svg" alt="" />CompEngineify</a></header>
   <main>
 <h1>Data Processing Addendum (DPA)</h1>
-<p><em>Last updated: 2026-09-15</em></p>
+<p><em>Last updated: 2026-12-24</em></p>
 <p>This DPA forms part of the agreement between CompEngineify LLC ("Processor") and the merchant
-("Controller") for use of CompEngine. It applies where the Controller's use involves personal
+("Controller") for use of CompEngineify. It applies where the Controller's use involves personal
 data protected by the GDPR, UK GDPR, or comparable laws.</p>
 <h2>1. Roles</h2>
 <p>The Controller determines the purposes and means of processing customer personal data. The
@@ -34,9 +34,13 @@ the app's configuration, and normal use of the service.</p>
 <ul>
 <li><strong>Subject matter:</strong> calculating compensation and commissions from the Controller's store data</li>
 <li><strong>Duration:</strong> the term of the subscription, plus the retention periods in section 7</li>
-<li><strong>Categories of data subjects:</strong> the Controller's customers and distributors</li>
-<li><strong>Categories of personal data:</strong> first and last name, email address, store customer id,
-  order line items and amounts, distributor relationships</li>
+<li><strong>Categories of data subjects:</strong> the Controller's customers, distributors and staff, and the
+  contacts its distributors keep</li>
+<li><strong>Categories of personal data:</strong> first and last name, email address, phone number, store
+  customer id; order line items and amounts, and the shipping city, state or province and country;
+  distributor relationships; acceptance of the distributor agreement (time, IP address, browser); where
+  the Controller uses them, tax forms (legal name, mailing address, taxpayer id, encrypted) and the email
+  address PayPal payments are sent to; distributors' own contact notes</li>
 <li><strong>Special categories:</strong> none. The Processor does not request or require sensitive data.</li>
 </ul>
 <h2>3. Processor obligations</h2>
@@ -49,12 +53,12 @@ the app's configuration, and normal use of the service.</p>
   assessments, taking into account the information available to the Processor
 - delete or return personal data at the end of the service, per section 7</p>
 <h2>4. Sub-processors</h2>
-<p>The Controller authorizes the sub-processors listed in the Privacy Policy (AWS, Shopify, and
-Anthropic where the AI assistant is enabled). The Processor remains responsible for their
+<p>The Controller authorizes the sub-processors listed in the Privacy Policy (AWS, Shopify, Resend,
+Cloudflare, Google, and Anthropic where the AI assistant is enabled). The Processor remains responsible for their
 performance and will give notice before adding a sub-processor, allowing the Controller to object.</p>
 <h2>5. Security measures</h2>
 <ul>
-<li>Encryption in transit (TLS) and at rest (AWS KMS) for all data</li>
+<li>Encryption in transit (TLS) and at rest (AWS KMS) for all data; taxpayer ids encrypted again with their own key</li>
 <li>Authentication required for all access; role-based limits on what each user can see</li>
 <li>Access to personal data is logged with the acting user and the record affected</li>
 <li>Secrets held in a managed secret store, never in source code</li>
@@ -69,7 +73,8 @@ Controller and assist the Controller in responding within the legal deadline.</p
 <h2>7. Deletion and return</h2>
 <p>On termination or uninstall, the Processor marks the store inactive immediately and deletes
 personal data within 24 months, or sooner on written request, except de-identified commission
-records retained for financial record-keeping.</p>
+records retained for financial record-keeping. Data held only because of the Shopify connection is
+erased when Shopify asks, 48 hours after uninstall.</p>
 <h2>8. International transfers</h2>
 <p>Processing occurs in the United States. For transfers from the EEA, UK, or Switzerland, the
 parties incorporate the EU Standard Contractual Clauses (module two, controller to processor),

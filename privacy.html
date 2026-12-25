@@ -21,28 +21,46 @@
 <body>
   <header><a href="index.html"><img src="img/compengineify-mark.svg" alt="" />CompEngineify</a></header>
   <main>
-<h1>CompEngine Privacy Policy</h1>
-<p><em>Last updated: 2026-09-15</em></p>
-<p>CompEngine ("we", "us") is operated by CompEngineify LLC. CompEngine is a compensation-plan
+<h1>CompEngineify Privacy Policy</h1>
+<p><em>Last updated: 2026-12-24</em></p>
+<p>CompEngineify ("we", "us") is operated by CompEngineify LLC. CompEngineify is a compensation-plan
 engine that calculates commissions for direct-sales and affiliate businesses ("merchants").</p>
 <p>This policy explains what we collect, why, and what choices you have. If you are a shopper who
-bought from a merchant using CompEngine, we process your data <strong>on that merchant's behalf</strong>, and
+bought from a merchant using CompEngineify, we process your data <strong>on that merchant's behalf</strong>, and
 their privacy policy governs the relationship. Contact them, or us, to exercise your rights.</p>
 <h2>1. Data we process</h2>
-<p><strong>From merchants (our customers):</strong>
-- Account details: name, email, company name, store domain
-- Billing status from Shopify (plan, subscription state). We never see card numbers.</p>
-<p><strong>From a merchant's store, on their behalf:</strong>
-- Customer first and last name, email address, Shopify customer id
-- Orders: line items, quantities, amounts, currency, order and refund status
-- Distributor relationships the merchant maintains (who enrolled whom)</p>
-<p><strong>We do not collect</strong> phone numbers, shipping or billing addresses, payment details, or browsing
-behavior, and we do not use tracking cookies for advertising.</p>
+<p><strong>From merchants (our customers):</strong></p>
+<ul>
+<li>Account details: name, email, company name, store domain, and the logins of the merchant's staff</li>
+<li>Billing status from Shopify (plan, subscription state). We never see card numbers.</li>
+<li>Support tickets and messages sent to us</li>
+</ul>
+<p><strong>From a merchant's store, on their behalf:</strong></p>
+<ul>
+<li>Customers and distributors: first and last name, email address, phone number, Shopify customer id</li>
+<li>Orders: line items, quantities, amounts, currency, order and refund status, and the shipping city,
+  state or province and country (not the street address or postal code)</li>
+<li>Distributor relationships the merchant maintains (who enrolled whom)</li>
+</ul>
+<p><strong>From distributors who use CompEngineify, for the merchant:</strong></p>
+<ul>
+<li>Their login, profile and language</li>
+<li>Their acceptance of the merchant's distributor agreement: when, from which IP address and browser</li>
+<li>Where the merchant collects tax forms: legal name, mailing address and taxpayer id (W-9). The
+  taxpayer id is encrypted, and only its last four digits are ever shown.</li>
+<li>Where the merchant pays through PayPal: the email address payments are sent to</li>
+<li>The contacts a distributor keeps for their own business (names, emails, phone numbers, notes,
+  birthdays, reminders), seen only by that distributor</li>
+</ul>
+<p><strong>We do not collect</strong> payment card details or browsing behavior, and we do not use tracking
+cookies for advertising.</p>
 <h2>2. Why we process it</h2>
 <ul>
 <li><strong>Calculate commissions and ranks</strong> — the core function merchants hire us for</li>
 <li><strong>Attribute orders</strong> to the correct distributor, by Shopify customer id or email</li>
-<li><strong>Enroll new distributors</strong> from referral links</li>
+<li><strong>Enroll new distributors</strong> from referral links, and record their acceptance of the merchant's agreement</li>
+<li><strong>Pay and report</strong> — payout files and PayPal payments, and the tax forms the merchant files (1099-NEC)</li>
+<li><strong>Notify</strong> — emails such as sign-in codes, commission statements and answers to tickets</li>
 <li><strong>Support</strong> — investigating a merchant's question about a calculation</li>
 <li><strong>Billing</strong> — managing the merchant's subscription through Shopify</li>
 <li><strong>Security</strong> — logging access to personal data and investigating incidents</li>
@@ -77,21 +95,43 @@ instructions under our Data Processing Addendum.</p>
 <td>AI assistant, only if the merchant enables it</td>
 <td>United States</td>
 </tr>
+<tr>
+<td>Resend</td>
+<td>Sending our emails (sign-in, notifications, statements)</td>
+<td>United States</td>
+</tr>
+<tr>
+<td>Cloudflare</td>
+<td>Domain names, and routing email sent to our support and privacy addresses</td>
+<td>United States</td>
+</tr>
+<tr>
+<td>Google (Gmail)</td>
+<td>Our support and privacy mailbox</td>
+<td>United States</td>
+</tr>
 </tbody>
 </table>
-<p>When a merchant enables the AI assistant, we send that distributor's own compensation figures
-(volumes, rank, earnings) to Anthropic to answer their question. We do not send customer names,
-emails, or order-level personal data.</p>
+<p>When a merchant enables the AI assistant, a user's question is sent to Anthropic with what is needed
+to answer it, read with that user's own permissions: their own figures (volumes, rank, earnings) and,
+when they ask about them, the names and figures of their customers and team that they can already see.
+Anthropic processes it to answer and does not use it to train its models.</p>
+<p>Services a merchant chooses to connect, such as PayPal (paying distributors) or Recharge
+(subscriptions), receive what that connection needs, under the merchant's own agreement with them.</p>
 <h2>5. Retention</h2>
 <ul>
 <li>Merchant account data: for the life of the subscription, then 24 months</li>
-<li>Customer personal data: deleted within 24 months of the merchant uninstalling the app</li>
+<li>Personal data of a merchant's customers and distributors, including tax forms and contact lists:
+  deleted within 24 months of the merchant uninstalling the app, or sooner when the merchant asks</li>
+<li>Data held only because of the Shopify connection (cached products, store credentials): erased
+  48 hours after uninstall, when Shopify asks</li>
 <li>Commission records: retained up to 7 years in de-identified form (ids and amounts only) for
   financial record-keeping</li>
 <li>Deletion requests are completed within 30 days</li>
 </ul>
 <h2>6. Security</h2>
-<p>Data is encrypted in transit with TLS. Access requires authentication, and roles limit what each
+<p>Data is encrypted in transit with TLS and at rest; taxpayer ids
+are encrypted again, with their own key. Access requires authentication, and roles limit what each
 user can see. Reads of personal data are logged. Backups are automated and retained. Full detail
 is in our data protection policy, available on request.</p>
 <h2>7. Your rights</h2>
@@ -103,7 +143,7 @@ within 30 days. You may also complain to your local data protection authority.</
 <p>Our systems run in the United States. Where data is transferred from the EEA or UK, we rely on
 Standard Contractual Clauses, included in our Data Processing Addendum.</p>
 <h2>9. Children</h2>
-<p>CompEngine is a business tool and is not directed to children under 16.</p>
+<p>CompEngineify is a business tool and is not directed to children under 16.</p>
 <h2>10. Changes</h2>
 <p>We will post changes here and update the date above. Material changes affecting merchants will
 be emailed.</p>
