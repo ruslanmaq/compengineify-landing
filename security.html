@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Security — CompEngineify</title>
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg" />
+  <style>
+    body { font-family: Inter, -apple-system, Segoe UI, Roboto, sans-serif; color: #0f172a; margin: 0; line-height: 1.65; }
+    header { background: #0f172a; padding: 16px 24px; }
+    header a { color: #fff; text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; gap: 8px; }
+    header img { width: 28px; height: 28px; }
+    main { max-width: 760px; margin: 0 auto; padding: 32px 24px 64px; }
+    h1 { font-size: 2rem; margin: .5rem 0 1rem; }
+    h2 { font-size: 1.3rem; margin-top: 2rem; }
+    a { color: #4f46e5; }
+    em { color: #64748b; }
+    footer { text-align: center; color: #64748b; font-size: .85rem; padding: 24px; border-top: 1px solid #e2e8f0; }
+  </style>
+</head>
+<body>
+  <header><a href="index.html"><img src="img/compengineify-mark.svg" alt="" />CompEngineify</a></header>
+  <main>
+<h1>Security at CompEngineify</h1>
+<p><em>Last updated: 2026-12-26</em></p>
+<p>CompEngineify calculates and records what your company pays its reps. This page describes how that data is kept safe. If your
+security team has a questionnaire, send it to <a href="mailto:support@compengineify.com">support@compengineify.com</a> and we will
+answer it.</p>
+
+<h2>Your data, kept apart</h2>
+<ul>
+<li>Each company has <strong>its own database</strong>. Nothing your company holds sits in a table beside another company's.</li>
+<li>Your data is yours. You can <strong>download all of it</strong> at any time, as spreadsheets, from inside the app, and we delete it
+  on request or as our <a href="dpa.html">Data Processing Addendum</a> describes.</li>
+<li>We never see card numbers: payments stay in your Shopify checkout.</li>
+</ul>
+
+<h2>Encryption</h2>
+<ul>
+<li>Everything travels over <strong>HTTPS (TLS)</strong>.</li>
+<li>Databases, backups and files are <strong>encrypted at rest</strong> with AWS Key Management Service, with automatic key rotation.</li>
+<li>Reps' taxpayer IDs are encrypted again with a separate key, and the app only ever shows their last four digits.</li>
+<li>Passwords and secrets are held in AWS Secrets Manager, never in our code.</li>
+</ul>
+
+<h2>Backups and recovery</h2>
+<ul>
+<li><strong>Continuous backups</strong>: any second of the last 35 days can be restored, and a monthly copy is kept beyond that.</li>
+<li>Restoring a single company, without touching the others, is a written, tested procedure.</li>
+<li>The database is protected against accidental deletion.</li>
+</ul>
+
+<h2>Who can see what</h2>
+<ul>
+<li>Every login has a role, and each role sees only its own screens: a rep sees their own business, never another rep's or the
+  company's. This is enforced on our servers, and automated tests check every page and every API route against its role.</li>
+<li>Every company staff login — administrators, finance and support — and every CompEngineify staff login uses <strong>two-factor authentication</strong>; inside your Shopify admin, Shopify's own sign-in does the same job.</li>
+<li>Our own operations screens are reachable only from approved networks.</li>
+<li>CompEngineify staff access a company's data only to set it up, support it or fix a problem.</li>
+</ul>
+
+<h2>A record of everything</h2>
+<ul>
+<li>An <strong>audit trail</strong> records who changed what: sponsors, statuses, settings, wallet adjustments, payouts, months committed
+  and plan versions put into effect.</li>
+<li>Every request to the app is logged with who made it.</li>
+<li>Each month's results are frozen when it is paid, so what was paid can always be shown — and explained, line by line.</li>
+</ul>
+
+<h2>Built to be checked</h2>
+<ul>
+<li>Over a thousand automated tests run before every release, including hand-worked commission cases checked to the cent.</li>
+<li>Every Shopify message is verified as genuinely from Shopify before it is acted on.</li>
+<li>Requests are rate-limited, and a release is only deployed once every test has passed.</li>
+</ul>
+
+<h2>If something goes wrong</h2>
+<p>We have a written incident response plan: detect, contain, assess, notify and fix. If a security incident affects your data, we
+tell you without undue delay and within 72 hours of confirming it, with what happened and what to do.</p>
+
+<h2>Where it runs</h2>
+<p>On Amazon Web Services in the United States (us-east-1). The services we use, and why, are listed in our
+<a href="privacy.html">Privacy Policy</a>.</p>
+
+<h2>Reporting a vulnerability</h2>
+<p>If you believe you have found a security problem, email <a href="mailto:support@compengineify.com">support@compengineify.com</a>
+with "Security" in the subject. Please don't access data that isn't yours; we will reply and keep you informed.</p>
+
+<h2>Certifications</h2>
+<p>We do not yet hold a SOC 2 report. We will gladly answer your security questionnaire and walk your team through how
+CompEngineify is built.</p>
+  </main>
+  <footer><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="dpa.html">Data Processing</a> · <a href="security.html">Security</a> · &copy; 2026 CompEngineify LLC</footer>
+</body>
+</html>
